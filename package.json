@@ -42,7 +42,7 @@
     "@vueuse/router": "14.1.0",
     "better-auth": "^1.4.17",
     "crossws": "^0.4.3",
-    "defu": "^6.1.4",
+    "defu": "^6.1.5",
     "drizzle-kit": "^0.31.8",
     "drizzle-orm": "^0.45.1",
     "idb-keyval": "^6.2.2",
