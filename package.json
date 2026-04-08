@@ -44,7 +44,7 @@
     "crossws": "^0.4.3",
     "defu": "^6.1.4",
     "drizzle-kit": "^0.31.8",
-    "drizzle-orm": "^0.45.1",
+    "drizzle-orm": "^0.45.2",
     "idb-keyval": "^6.2.2",
     "interactjs": "^1.10.27",
     "loro-codemirror": "^0.3.3",
