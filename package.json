@@ -77,7 +77,7 @@
     "@vueuse/components": "^14.1.0",
     "@vueuse/nuxt": "^14.1.0",
     "eslint-plugin-oxlint": "^1.42.0",
-    "nitropack": "^2.13.1",
+    "nitropack": "^2.13.4",
     "nuxt": "^4.3.0",
     "nuxt-ssr-lit": "^1.6.32",
     "nuxthub": "^0.9.4",
